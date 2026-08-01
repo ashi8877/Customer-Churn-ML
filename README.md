@@ -47,11 +47,21 @@ This project predicts whether a customer will leave the bank (churn) using Machi
 ## 📌 Conclusion
 The Logistic Regression model successfully predicts customer churn with approximately 81.6% accuracy. The project demonstrates the complete machine learning workflow including data preprocessing, model training, and evaluation.
 
+##requirements.txt
 --pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 jupyter-
+
+##Topic
+machine-learning
+python
+customer-churn
+logistic-regression
+scikit-learn
+codsoft
+data-science
 **CodSoft Machine Learning Internship - Task 3**
 
