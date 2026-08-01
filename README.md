@@ -61,7 +61,5 @@ python
 customer-churn
 logistic-regression
 scikit-learn
-codsoft
 data-science
-**CodSoft Machine Learning Internship - Task 3**
 
